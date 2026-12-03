@@ -26,6 +26,7 @@ The definitive FrontWars io strategy guide and fan wiki. Master advanced tactics
 - **FrontWars io - 究極の戦略ガイド＆ファンWiki** (JA Featured Game): https://front-wars.org/ja
 - **OpenFront：無料戦術PvPストラテジーゲーム** (JA): https://front-wars.org/ja/game/openfront
 - **FrontWars io Unblock - 学校や職場で無料プレイ** (JA): https://front-wars.org/ja/game/unblocked
+- **Just Fight - Free Arcade Fighting Game**: https://front-wars.org/game/just-fight
 - **Knights' Arena Castle Defense - Free Medieval Action Game**: https://front-wars.org/game/knights-arena
 - **FrontWars io - 궁극의 전략 가이드 & 팬 위키** (KO Featured Game): https://front-wars.org/ko
 - **OpenFront: 무료 전술 PvP 전략 게임** (KO): https://front-wars.org/ko/game/openfront
@@ -42,4 +43,5 @@ The definitive FrontWars io strategy guide and fan wiki. Master advanced tactics
 - **The Third Direction - Free 2D Boss Rush Action Game**: https://front-wars.org/game/the-third-direction
 - **FrontWars io Unblocked - Play Free at School & Work**: https://front-wars.org/game/unblocked
 - **War The Knights - Massive Medieval Battles Free Online**: https://front-wars.org/game/war-the-knights
+- **Warlord Army - Free Browser War Strategy Game**: https://front-wars.org/game/warlord-army
 - **Winter Clash 3D - Free Browser Holiday Team Shooter**: https://front-wars.org/game/winter-clash-3d
