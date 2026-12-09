@@ -41,6 +41,7 @@ The definitive FrontWars io strategy guide and fan wiki. Master advanced tactics
 - **Space Wars Battleground - Free Browser Shooter**: https://front-wars.org/game/space-wars-battleground
 - **Stick Man Battle Fighting - Free Stickman Action Game**: https://front-wars.org/game/stick-man-battle-fighting
 - **Stickman Swing - Free Physics Swinging Action Game**: https://front-wars.org/game/stickman-swing
+- **Supermarket Brawl - Free Katana Wave Survival Game**: https://front-wars.org/game/supermarket-brawl
 - **SWAT Ops: Bodycamera - Free Browser Tactical FPS**: https://front-wars.org/game/swat-ops-bodycamera
 - **Tapshot io - Free Multiplayer FPS Arena Shooter**: https://front-wars.org/game/tapshot-io
 - **The 2011 Jupiter Incident - Free Browser Horror FPS**: https://front-wars.org/game/the-2011-jupiter-incident
