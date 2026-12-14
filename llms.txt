@@ -16,6 +16,7 @@ The definitive FrontWars io strategy guide and fan wiki. Master advanced tactics
 - **FrontWars io - Guía Estratégica Definitiva y Wiki de Fans** (ES-ES Featured Game): https://front-wars.org/es-es
 - **OpenFront: Juego de Estrategia PvP Táctico Gratis** (ES-ES): https://front-wars.org/es-es/game/openfront
 - **FrontWars io Desbloqueado - Juega Gratis en la Escuela y el Trabajo** (ES-ES): https://front-wars.org/es-es/game/unblocked
+- **Final Squad - Free Zombie Squad Survival Shooter**: https://front-wars.org/game/final-squad
 - **Fortress Front - Free 3D Siege Strategy Game**: https://front-wars.org/game/fortress-front
 - **FrontWars io - Guide Stratégique Ultime & Wiki Fan** (FR Featured Game): https://front-wars.org/fr
 - **OpenFront : Jeu de Stratégie PvP Tactique Gratuit** (FR): https://front-wars.org/fr/game/openfront
@@ -45,6 +46,7 @@ The definitive FrontWars io strategy guide and fan wiki. Master advanced tactics
 - **Supermarket Brawl - Free Katana Wave Survival Game**: https://front-wars.org/game/supermarket-brawl
 - **SWAT Ops: Bodycamera - Free Browser Tactical FPS**: https://front-wars.org/game/swat-ops-bodycamera
 - **Tapshot io - Free Multiplayer FPS Arena Shooter**: https://front-wars.org/game/tapshot-io
+- **Territory War - Free Turn-Based Tactics Battle Game**: https://front-wars.org/game/territory-war
 - **The 2011 Jupiter Incident - Free Browser Horror FPS**: https://front-wars.org/game/the-2011-jupiter-incident
 - **The Last Mob - Free Zombie Survival Action Game**: https://front-wars.org/game/the-last-mob
 - **The Third Direction - Free 2D Boss Rush Action Game**: https://front-wars.org/game/the-third-direction
